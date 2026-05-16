@@ -1,0 +1,5 @@
+Runner/GlobalRunner.class
+StepDefinitions/QaPracticeDefinition.class
+Page/NetlifyPage.class
+Page/QaPracticePage.class
+StepDefinitions/NetlifyDefinition.class

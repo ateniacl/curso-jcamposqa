@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: Runner.GlobalRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 4.436 s <<< FAILURE! -- in Runner.GlobalRunner
+Portal de QA practice.Validar login en QA practice con credenciales correctas -- Time elapsed: 4.012 s <<< FAILURE!
+java.lang.AssertionError: El elemento login es visible
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at StepDefinitions.QaPracticeDefinition.seValidaVisualizacionDeElementoPorVariable(QaPracticeDefinition.java:36)
+	at ✽.se valida visualizacion de elemento por variable "Login - Shop"(file:///Users/asdrubal.tenia/Desktop/Proyecto%20atenia/practica-organizacional-v2/src/test/resources/cucumber/qapractice.feature:8)
+

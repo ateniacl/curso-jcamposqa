@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="4.054" tests="1" skipped="0" failures="1" errors="0">
+<testcase classname="Portal de QA practice" name="Validar login en QA practice con credenciales correctas" time="3.97">
+<failure type="java.lang.AssertionError" message="El elemento login es visible">
+<![CDATA[java.lang.AssertionError: El elemento login es visible
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at StepDefinitions.QaPracticeDefinition.seValidaVisualizacionDeElementoPorVariable(QaPracticeDefinition.java:36)
+	at ✽.se valida visualizacion de elemento por variable "Login - Shop"(file:///Users/asdrubal.tenia/Desktop/Proyecto%20atenia/practica-organizacional-v2/src/test/resources/cucumber/qapractice.feature:8)
+]]>
+</failure>
+<system-out><![CDATA[
+Given ingreso a la pagina web QA practice "https://qa-practice.netlify.app/auth_ecommerce".passed
+And se valida visualizacion de elemento.....................................passed
+And se valida visualizacion de elemento por variable "Login - Shop".........failed
+]]></system-out>
+</testcase>
+</testsuite>
